@@ -168,7 +168,7 @@
       "lifecycle": "canonical",
       "evidence": {
         "provenance": "FACT",
-        "efficacy": "DIRECT",
+        "efficacy": "INDIRECT",
         "coi": null
       },
       "combines": [
@@ -303,7 +303,7 @@
       "lifecycle": "canonical",
       "evidence": {
         "provenance": "FACT",
-        "efficacy": "DIRECT",
+        "efficacy": "INDIRECT",
         "coi": null
       },
       "combines": [
@@ -324,7 +324,7 @@
       ],
       "lifecycle": "canonical",
       "evidence": {
-        "provenance": "FACT",
+        "provenance": "SIGNAL",
         "efficacy": "INDIRECT",
         "coi": null
       },
@@ -634,7 +634,7 @@
       "lifecycle": "canonical",
       "evidence": {
         "provenance": "SIGNAL",
-        "efficacy": "DIRECT",
+        "efficacy": "INDIRECT",
         "coi": null
       },
       "combines": [
@@ -679,7 +679,7 @@
       "lifecycle": "canonical",
       "evidence": {
         "provenance": "FACT",
-        "efficacy": "DIRECT",
+        "efficacy": "INDIRECT",
         "coi": null
       },
       "combines": [],
@@ -740,8 +740,8 @@
       "thinkers": [],
       "lifecycle": "canonical",
       "evidence": {
-        "provenance": "FACT",
-        "efficacy": "DIRECT",
+        "provenance": "SIGNAL",
+        "efficacy": "INDIRECT",
         "coi": null
       },
       "combines": [
@@ -790,7 +790,7 @@
       "lifecycle": "canonical",
       "evidence": {
         "provenance": "FACT",
-        "efficacy": "DIRECT",
+        "efficacy": "INDIRECT",
         "coi": null
       },
       "combines": [

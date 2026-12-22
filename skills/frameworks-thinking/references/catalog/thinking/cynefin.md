@@ -29,5 +29,5 @@ source_section: "master L150-155"
 - **Origin** `[FACT]`: Dave Snowden, IBM, 1999; mainstreamed via 2007 HBR (with Mary Boone). [source: https://en.wikipedia.org/wiki/Cynefin_framework]
 - **Structure (5 domains):** Clear (sense-categorize-respond) · Complicated (sense-analyze-respond) · Complex (probe-sense-respond) · Chaotic (act-sense-respond) · Confusion/Disorder.
 - **SWOT:** **S** stops applying linear solutions to complex problems · **W** abstract, hard to operationalize fast · **O** essential for GenAI (classify as complex/chaotic) · **T** defaulting to "Clear"-domain solutions out of comfort.
-- **Case study:** European Commission (JRC) used it to shift from analysis-paralysis to act-sense-respond in systemic crises. [source: https://thecynefin.co/library/managing-complexity-and-chaos-in-times-of-crisis/]
+- **Case study:** The European Commission's Joint Research Centre co-published a field guide with the Cynefin Centre on managing complexity and chaos in crises. That shows adoption, not results. [self-reported: https://thecynefin.co/library/managing-complexity-and-chaos-in-times-of-crisis/] [corrected 2026-12: the source describes a guide, not an outcome]
 - **Evidence** `[INDIRECT]` — qualitative validation.
