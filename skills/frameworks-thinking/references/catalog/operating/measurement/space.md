@@ -10,7 +10,7 @@ thinkers: [forsgren]
 school: null
 evidence:
   provenance: FACT
-  efficacy: DIRECT
+  efficacy: INDIRECT
   coi: null
 lifecycle: canonical
 combines: [OP-dora]
@@ -27,4 +27,4 @@ source_section: "master L372-377"
 - **Structure:** `Satisfaction & Well-being + Performance + Activity + Communication & Collaboration + Efficiency & Flow.`
 - **SWOT:** **S** productivity is multi-dimensional, prevents toxic single-metric optimization · **W** needs qualitative surveys + telemetry (harder than DORA) · **O** essential for measuring AI-coding-assistant ROI (Flow without degrading Collaboration) · **T** survey fatigue if Satisfaction is over-polled without action.
 - **Case study:** Distributing code review load across experience levels improves velocity and satisfaction. [case cut 2026-07: specific examples unverifiable]
-- **Combine:** DORA (SPACE is the qualitative wrapper for DORA's system metrics). Evidence: Gemini `[DIRECT]` (peer-reviewed); ChatGPT `[INDIRECT]→[DIRECT]` (implementation evidence still evolving).
+- **Combine:** DORA (SPACE is the qualitative wrapper for DORA's system metrics). Evidence: Gemini `[DIRECT]` (peer-reviewed); ChatGPT `[INDIRECT]→[DIRECT]` (implementation evidence still evolving). *Adjudication: INDIRECT.*

@@ -79,7 +79,7 @@ A meta-point both research corpora agree on: **the older systems have materially
 > The per-framework deep-dives now live as one file each under `catalog/`, addressable by stable `{TAXON}-{slug}` ID.
 > The machine index is `catalog.json` (ID → path + facets). Each file preserves the original block format
 > (Origin · Definition · Structure · SWOT · Use/fails · Case study · Combine/Conflict · Evidence) plus grounding state.
-> **Grounding:** every file is grounded — each factual claim carries an inline evidence marker (`[source:]` / `[self-reported:]` / `[case cut]` / `[unverified]` / `[corrected]`). See PART E for the method.
+> **Grounding:** origins, cases, and headline numbers carry an inline evidence marker (`[source:]` / `[self-reported:]` / `[case cut]` / `[unverified]` / `[corrected]`). See PART E for the method.
 
 ### Operating · Strategy → [`operating/strategy/`](operating/strategy/)
 `OP-okrs` · `OP-mbo` · `OP-v2mom` · `OP-working-backwards` · `OP-playing-to-win` · `OP-gotta-believes` · `OP-wardley-mapping` · `OP-three-horizons` · `OP-blue-ocean` · `OP-jtbd` · `OP-lesser-strategy`
@@ -131,9 +131,9 @@ Both research corpora keep an explicit graveyard. The shared thesis: **branded p
 
 | Framework | The critique | Who made it | Surviving core |
 |-----------|--------------|-------------|----------------|
-| **Spotify "model"** | Never a universal recipe — a snapshot of a ~300-person moment. Imitators copied vocabulary (Squads/Tribes/Chapters/Guilds) without the culture; ING pivoted to LeSS. | Henrik Kniberg (its own author); ING's pivot | Cross-functional autonomy |
+| **Spotify "model"** | Never a universal recipe — a snapshot of a ~300-person moment. Imitators copied vocabulary (Squads/Tribes/Chapters/Guilds) without the culture; one ING group later moved 7 teams to LeSS. | Henrik Kniberg (its own author); an ING lending group | Cross-functional autonomy |
 | **SAFe** | Recreates top-down command-and-control in Agile vocabulary; "industrialized ceremony"; senior devs decline SAFe roles. | Thoughtworks; independent agile practitioners; the "SAFe Delusion" community | Enterprise coordination *is* a real need — but earn it, don't ceremonialize it |
-| **Strict top-down OKR cascading** | 5-layer cascades take weeks, ignore lateral dependencies, enable micromanagement (Sears 2013). | Both corpora | Directional OKRs teams *interpret* rather than mirror |
+| **Strict top-down OKR cascading** | 5-layer cascades take weeks, ignore lateral dependencies, enable micromanagement. | Both corpora | Directional OKRs teams *interpret* rather than mirror |
 | **MBO / management-by-numbers** | Numerical targets displace systems thinking; people optimize the target, not the system. | W. Edwards Deming (the canonical critique) | Explicit shared outcomes (which became OKRs) |
 | **Six Sigma in innovation contexts** | Eliminating variance kills breakthrough R&D (3M under McNerney). | Business press; the 3M case | Defect reduction in *mature/commodity* operations |
 | **Blue Ocean Strategy** | Retrospective survivorship storytelling; wins reinterpreted as "blue oceans," failures invisible; weak falsifiability. | ChatGPT (strongest); Gemini milder | The ERRC value-innovation discipline as a *generative* tool |
@@ -162,7 +162,7 @@ An honest read on where this landscape is thin — critical before anything here
 1. **Management research is mostly weak.** The field has few controlled studies. Most framework "evidence" is adoption evidence (companies use it) not causal evidence (it caused the outcome). Treat efficacy claims accordingly.
 2. **Survivorship bias is pervasive.** The flagship cases — Google/OKRs, Amazon/PR-FAQ, Spotify, P&G/Playing-to-Win, Nintendo/Blue-Ocean — are apex-predator stories where the framework can't be isolated from monopoly economics, talent density, or founder leadership. The failures that used the same framework are invisible.
 3. **The two research corpora disagree systematically on efficacy.** ChatGPT grades conservatively (`INDIRECT`/`ABSENT`); Gemini grades generously (`DIRECT`), often when its own underlying source is a vendor blog. Where they conflict (OKRs, PR-FAQ, Playing to Win, Three Horizons, JTBD), this guide defaulted to the conservative grade — but a reader should know the disagreement exists.
-4. **Owner-promoted cases dominate the "proof."** V2MOM (Salesforce), Shape Up (Basecamp), 4DX (Marriott/FranklinCovey), EOS (Wickman), Bowtie (Canva/Winning-by-Design), GIST (Gilad/Google), SAFe (Scaled Agile) — all carry COI flags. Weight their outcomes accordingly.
+4. **Owner-promoted cases dominate the "proof."** V2MOM (Salesforce), Shape Up (Basecamp), 4DX (Opryland/FranklinCovey), EOS (Wickman), Bowtie (Canva/Winning-by-Design), GIST (Gilad/Google), SAFe (Scaled Agile) — all carry COI flags. Weight their outcomes accordingly.
 5. **Single-sourced claims to verify before featuring:** Wells Fargo as the measurement cautionary case (ChatGPT-only); the EOS "~500 person ceiling" (Gemini-only, unsupported precision); the DACI/Intuit-1980s attribution (Intuit founded 1983); the assertion Spotify "abandoned" its model as flat fact.
 6. **Newer frameworks rest on thin ground:** V2MOM, GIST, health scores, Bowtie, PR-FAQ, EOS, and SAFe outcomes all have practitioner/vendor evidence only. The North Star Metric specifically has academic pushback (delayed, statistically insensitive — needs proxy/blended metrics).
 7. **Frameworks with NO company case study in any source** (don't imply one): standalone Kanban, Agile/Scrum (only "industry canon"), MBO (only Intel-as-origin), and most tier-two items (BHAG, OODA, Team Topologies, MoSCoW, WSJF, Dual-Track, Scrum-of-Scrums).
@@ -174,13 +174,13 @@ An honest read on where this landscape is thin — critical before anything here
 This catalog was **synthesized** from multiple independent deep-research passes plus a seed reference map, reconciled via a 4-agent knowledge-synthesis merge (inventory · deep-dives · cross-cutting synthesis · citation audit) under a fixed rule: **framing/voice from the seed map; depth, SWOT, and cases from the case-study pass; efficacy skepticism from the skeptic pass; conflicts adjudicated inline, never averaged.** Roughly 37 source conflicts were catalogued; the ~15 material ones (5 layer-placement disputes, ~6 evidence-grade disputes, several origin-date/attribution disputes) are flagged with ⚠️ at point of use.
 
 ### Grounding honesty is the point
-Every factual claim was re-grounded to a terminal state and carries an inline evidence marker (full legend in the README):
+Origins, cases, and headline numbers carry an inline evidence marker (full legend in the README); analysis such as SWOT and fit notes does not:
 
 - **`[source:]`** — independently verifiable, with a resolvable citation.
 - **`[self-reported:]`** — the number or case comes from the framework's own owner/vendor; use it, but say "self-reported."
 - **`[case cut]` / `[unverified]` / `[corrected]`** — re-grounding outcomes: a claim that couldn't be independently grounded was cut or flagged, not dressed up.
 
-Of the 83 publish-critical claims, **33 grounded independently, 32 are labeled self-reported, and 18 were cut, corrected, or downgraded.** Two source-level factual errors were caught and corrected in the process (the Prime Video microservices→monolith causality, and a wrong "no case study" note on Kanban). The resolvable bibliography (`bibliography.md`) carries 57 URLs, tiered by authority.
+Of the 83 publish-critical claims, **33 grounded independently, 32 are labeled self-reported, and 18 were cut, corrected, or downgraded** in the July 2026 audit. A December 2026 recheck of the cited pages corrected, relabeled, or cut more; most of those changes are marked `2026-12` in the entries. Two source-level factual errors were caught and corrected in the process (the Prime Video microservices→monolith causality, and a wrong "no case study" note on Kanban). The resolvable bibliography (`bibliography.md`) carries 65 URLs, tiered by authority.
 
 ### The two evidence axes (kept separate, per framework)
 - **Origin-provenance:** `FACT` (origin established) vs. `SIGNAL` (plausible, single-source).
